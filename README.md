@@ -30,9 +30,9 @@
 ### 💼 Experience
 
 **🔹 Software Developer Intern @ Cognocore Solution**  
-*Mar 2025 – Present*
+*Mar 2025 – Aug 2026*
 
-**🔹 MERN Stack Intern @ Codig Blocks**  
+**🔹 MERN Stack Intern @ Coding Blocks**  
 *Sep 2025 – Jan 2026*
 
 **🔹 Web Developer Intern @ IIT Bombay**  
