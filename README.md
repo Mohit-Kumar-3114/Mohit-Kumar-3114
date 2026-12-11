@@ -20,7 +20,7 @@
 
    </td>
    <td width="40%">
-     <img align="right" src="https://www.chawtechsolutions.com/wp-content/uploads/2019/03/senior-front-end-developer-openings-1.gif" width="400"/>
+     <img align="right" src="https://drive.google.com/file/d/1WZsB_WlPVg7a78Msn69YBW5y9au6kNdX/view?usp=sharing" width="400"/>
    </td>
   </tr>
 </table>
