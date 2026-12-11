@@ -20,7 +20,7 @@
 
    </td>
    <td width="40%">
-     <img align="right" src="https://drive.google.com/file/d/1WZsB_WlPVg7a78Msn69YBW5y9au6kNdX/view"/>
+<img align="right" src="https://drive.google.com/uc?export=view&id=1WZsB_WlPVg7a78Msn69YBW5y9au6kNdX" width="400"/>
    </td>
   </tr>
 </table>
