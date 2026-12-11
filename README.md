@@ -68,7 +68,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Mohit-Kumar-3114&show_icons=true&locale=en" alt="GitHub Stats" />
+      <img src="https://gitshine.com/api?username=Mohit-Kumar-3114&show_icons=true&locale=en" alt="GitHub Stats" />
     </td>
     <td>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohit-Kumar-3114" alt="GitHub Streak" />
