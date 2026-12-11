@@ -12,8 +12,8 @@
     <td width="60%">
       
 ### 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Science Engineering @ DITM (GGSIPU)  
+- 🎓 M.Tech in Computer Science Engineering @ MERI CET (MDU) [2026-2028]
+- 🎓 B.Tech in Computer Science Engineering @ DITM (GGSIPU) [2022-2026]
 - 🌐 Portfolio: [https://mohit-portfolio-dcym.vercel.app/](https://mohit-portfolio-dcym.vercel.app/)  
 - 📫 Email: **mohitahlawat912@gmail.com**  
 - 🔗 LinkedIn: [linkedin.com/in/mohit-kumar-79866a264](https://www.linkedin.com/in/mohit-kumar-79866a264)
