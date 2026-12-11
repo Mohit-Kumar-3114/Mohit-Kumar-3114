@@ -55,9 +55,9 @@
 `MongoDB` `PostgreSQL`  
 
 **Tools & Platforms**:  
-`Git` `GitHub` `Bitbucket` `Docker` `Postman` `Vercel` `Render`  
+`Git` `GitHub` `Bitbucket` `Docker` `Postman` `Vercel` `Render` `VS Code` `Cursor AI` `Chatgpt` `Claude AI` `Github Copliot`           
 
-**CS Concepts**:  
+**Course Subjects**:  
 `Data Structures` `Algorithms` `OOP's` `DBMS` `OS` `Computer Networks`  
 
 ---
@@ -77,7 +77,7 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mohit-Kumar-3114&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
+  <img src="https://gitshine.com/api/top-langs?username=Mohit-Kumar-3114&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
 </p>
 
 ---
